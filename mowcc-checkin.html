@@ -35,7 +35,9 @@
 					<nav id="nav">
 						<ul class="links">
 							<li><a href="index.html">Projects</a></li>
-							<li class="active"><a href="index.html#case-studies">Case Studies</a></li>
+							<li><a href="index.html#infrastructure">Infrastructure</a></li>
+							<li class="active"><a href="index.html#automation">Automation</a></li>
+							<li><a href="index.html#data">Data</a></li>
 							<li><a href="generic.html">About Me</a></li>
 						</ul>
 						<ul class="icons">
@@ -60,14 +62,12 @@
 							</ul>
 
 							<p class="note">This is a case study only. The source code and all operational data belong to Meals on Wheels
-							Collin County and are not published. <strong>Every screenshot uses made-up sample data.</strong></p>
+							Collin County and are not published. <strong>Every screenshot uses made-up sample data, and security details are left out.</strong></p>
 
 							<h2>The problem</h2>
 							<p>Meals on Wheels Collin County delivers meals to older and disabled neighbors across the county. On
-							delivery days, dozens of volunteers pull into the loading area. Each one needs a delivery route, the login for
-							that route in the delivery app, and their meal boxes brought to the right loading lane.</p>
-							<p>Without a system, staff had to track which routes were still open, read logins out loud, and keep track of
-							who was in which lane, all while cars lined up.</p>
+							delivery days, dozens of volunteers pull into the loading area. Each one needs a delivery route, and their meal boxes brought to the right loading lane.</p>
+							<p>Without a system, staff had to track which routes were still open and keep track of who was in which lane, all while cars lined up.</p>
 
 							<h2>The solution</h2>
 							<p>Volunteers use a web app on their own phones, with nothing to download. They scan a QR code, type their
@@ -84,8 +84,8 @@
 									<p>2. Choose a city (shows open routes left)</p>
 								</div>
 								<div class="col-4 col-12-small">
-									<span class="image fit"><img src="images/mowcc/checkin-assigned.png" alt="Assigned route screen with stops, lane, and delivery-app login" /></span>
-									<p>3. Route, stops, lane, and login, ready to go</p>
+									<span class="image fit"><img src="images/mowcc/checkin-assigned.png" alt="Assigned route screen with stops and lane" /></span>
+									<p>3. Route, stops and lane, ready to go</p>
 								</div>
 							</div>
 
@@ -119,9 +119,7 @@
 									</thead>
 									<tbody>
 										<tr><td>Web app, not a native app</td><td>Volunteers, many of them retirees, use their own phones. Nothing to download means no setup barrier.</td></tr>
-										<tr><td>Simple, low-cost stack (Node + SQLite)</td><td>The nonprofit has no IT department. It runs on an office PC and backs up by copying one file.</td></tr>
-										<tr><td>Secure public tunnel instead of paid cloud hosting</td><td>Volunteers load outdoors on cell data, so the app has to be reachable from the internet. This kept the hosting cost at $0.</td></tr>
-										<tr><td>Secret-key QR code, plus a PIN on staff pages</td><td>Only people at the loading area can check in or see route logins.</td></tr>
+										<tr><td>Simple, low-cost stack (Node + SQLite)</td><td>I'm the only IT person, so it had to be cheap to run and easy to back up.</td></tr>
 										<tr><td>Check-ins are never hard-deleted</td><td>Staff can undo mistakes, and history stays complete for reporting.</td></tr>
 									</tbody>
 								</table>
@@ -133,11 +131,10 @@
 								and very large buttons.</li>
 								<li>Adoption matters more than sophistication. The Excel sync and the written SOP did as much for adoption as any
 								technical feature.</li>
-								<li>How to secure an app that has to be public, with protection matched to the real risk.</li>
 							</ul>
 
 							<ul class="actions special">
-								<li><a href="index.html#case-studies" class="button">Back to Case Studies</a></li>
+								<li><a href="index.html#automation" class="button">Back to Projects</a></li>
 							</ul>
 						</section>
 
@@ -149,10 +146,6 @@
 							<section class="alt">
 								<h3>Location</h3>
 								<p>Collin County, Texas</p>
-							</section>
-							<section>
-								<h3>Email</h3>
-								<p><a href="mailto:hassamk234@gmail.com">hassamk234@gmail.com</a></p>
 							</section>
 							<section>
 								<h3>Social</h3>

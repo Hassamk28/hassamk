@@ -6,10 +6,10 @@
 -->
 <html>
 	<head>
-		<title>Hassam Khan | Data Analyst Portfolio</title>
+		<title>Hassam Khan | IT Infrastructure, Automation and Data</title>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
-		<meta name="description" content="Hassam Khan, data analyst. Projects in SQL, Python, Tableau, Power BI, and Excel, plus real-world tools built for Meals on Wheels Collin County." />
+		<meta name="description" content="Hassam Khan, Director of Data, Technology &amp; Innovation. Projects in networking, Microsoft 365, automation and data." />
 		<link rel="stylesheet" href="assets/css/main.css" />
 		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
 	</head>
@@ -21,8 +21,8 @@
 				<!-- Intro -->
 					<div id="intro">
 						<h1>Hassam Khan</h1>
-						<p>Data Analyst &middot; SQL &middot; Python &middot; Tableau &middot; Power BI &middot; Excel<br />
-						I turn messy data into clear answers, and build tools that real teams use every day.</p>
+						<p>Director of Data, Technology &amp; Innovation<br />
+						I run the network, devices, Microsoft 365, automation and reporting for a Texas nonprofit.</p>
 						<ul class="actions">
 							<li><a href="#header" class="button icon solid solo fa-arrow-down scrolly">Continue</a></li>
 						</ul>
@@ -37,7 +37,9 @@
 					<nav id="nav">
 						<ul class="links">
 							<li class="active"><a href="index.html">Projects</a></li>
-							<li><a href="index.html#case-studies">Case Studies</a></li>
+							<li><a href="index.html#infrastructure">Infrastructure</a></li>
+							<li><a href="index.html#automation">Automation</a></li>
+							<li><a href="index.html#data">Data</a></li>
 							<li><a href="generic.html">About Me</a></li>
 						</ul>
 						<ul class="icons">
@@ -52,26 +54,113 @@
 						<!-- Featured Post -->
 							<article class="post featured">
 								<header class="major">
-									<span class="date">Real-world project &middot; In production</span>
-									<h2><a href="mowcc-checkin.html">Volunteer Check-In System<br />
-									for Meals on Wheels Collin County</a></h2>
-									<p>A web app that volunteers use from their own phones. They scan a QR code, get a meal-delivery route assigned
-									instantly, and see their route details and delivery-app login. Meanwhile, a live dashboard on staff iPads tells
-									loaders which lane to bring the boxes to. It's used on every delivery day across 90+ routes.</p>
-									<p><strong>Node.js &middot; Express &middot; SQLite &middot; JavaScript &middot; Excel</strong></p>
+									<span class="date">Infrastructure &middot; Case study</span>
+									<h2><a href="https://github.com/Hassamk28/PortfolioProjects/tree/develop/infrastructure/office-network-modernization">Office Network and<br />
+									Camera Modernization</a></h2>
+									<p>I moved a nonprofit office from a mix of vendors to one UniFi platform. I planned it, chose the gear,
+									staged it before install day, put in the gateway and PoE switch, cleaned up the rack, and replaced
+									the cameras.</p>
+									<p><strong>UniFi gateway &middot; PoE switching &middot; Cameras &middot; Cellular failover</strong></p>
 								</header>
-								<a href="mowcc-checkin.html" class="image main"><img src="images/mowcc/dashboard.png" alt="Live staff dashboard showing volunteer check-ins by lane, route, and box count (sample data)" /></a>
 								<ul class="actions special">
-									<li><a href="mowcc-checkin.html" class="button large">Read the Case Study</a></li>
+									<li><a href="https://github.com/Hassamk28/PortfolioProjects/tree/develop/infrastructure/office-network-modernization" class="button large">Read the Case Study</a></li>
 								</ul>
 							</article>
 
-						<!-- Case studies -->
-							<header class="major" id="case-studies" style="text-align:center; margin-bottom:2rem;">
-								<h2>More Work for Meals on Wheels</h2>
-								<p>Reporting and analytics for a nonprofit serving seniors across Collin County. Every image uses sample data.</p>
+						<!-- Infrastructure -->
+							<header class="major" id="infrastructure" style="text-align:center; margin-bottom:2rem;">
+								<h2>Infrastructure</h2>
+								<p>Networks, servers, Microsoft 365 and devices.</p>
 							</header>
 							<section class="posts">
+								<article>
+									<header>
+										<span class="date">Proxmox &middot; Docker &middot; Tailscale</span>
+										<h2><a href="https://github.com/Hassamk28/PortfolioProjects/tree/develop/infrastructure/homelab">Personal Homelab</a></h2>
+									</header>
+									<p><strong>In progress.</strong> A Proxmox server at home running Home Assistant, a self-hosted photo server with test data, and private remote access. NAS storage and VLANs are next.</p>
+									<ul class="actions special">
+										<li><a href="https://github.com/Hassamk28/PortfolioProjects/tree/develop/infrastructure/homelab" class="button">View Project</a></li>
+									</ul>
+								</article>
+								<article>
+									<header>
+										<span class="date">SharePoint &middot; Entra ID &middot; PowerShell</span>
+										<h2><a href="https://github.com/Hassamk28/PortfolioProjects/tree/develop/infrastructure/microsoft-365-sharepoint">Microsoft 365 and SharePoint Restructuring</a></h2>
+									</header>
+									<p>Built department sites with group-based permissions, moved content from about 30 legacy sites with a script, and removed about 52 inactive groups.</p>
+									<ul class="actions special">
+										<li><a href="https://github.com/Hassamk28/PortfolioProjects/tree/develop/infrastructure/microsoft-365-sharepoint" class="button">Read Case Study</a></li>
+									</ul>
+								</article>
+								<article>
+									<header>
+										<span class="date">Intune &middot; Autopilot &middot; iPadOS</span>
+										<h2><a href="https://github.com/Hassamk28/PortfolioProjects/tree/develop/infrastructure/device-management">Device Management</a></h2>
+									</header>
+									<p>Laptops and field iPads managed from one place, with Autopilot re-provisioning, automated enrollment, app assignment and compliance policies.</p>
+									<ul class="actions special">
+										<li><a href="https://github.com/Hassamk28/PortfolioProjects/tree/develop/infrastructure/device-management" class="button">Read Case Study</a></li>
+									</ul>
+								</article>
+							</section>
+
+						<!-- Automation -->
+							<header class="major" id="automation" style="text-align:center; margin-bottom:2rem;">
+								<h2>Automation</h2>
+								<p>Tools that take repeated manual steps off people's plates. Images use sample data.</p>
+							</header>
+							<section class="posts">
+								<article>
+									<header>
+										<span class="date">Power Automate &middot; SharePoint &middot; Jotform</span>
+										<h2><a href="https://github.com/Hassamk28/PortfolioProjects/tree/develop/automation/power-automate-workflows">Power Automate Workflows</a></h2>
+									</header>
+									<p>Onboarding and offboarding, client intake from form to filed PDF, and a daily morning briefing for the CEO.</p>
+									<ul class="actions special">
+										<li><a href="https://github.com/Hassamk28/PortfolioProjects/tree/develop/automation/power-automate-workflows" class="button">Read Case Study</a></li>
+									</ul>
+								</article>
+								<article>
+									<header>
+										<span class="date">Node.js &middot; SQLite</span>
+										<h2><a href="mowcc-checkin.html">Volunteer Check-In System</a></h2>
+									</header>
+									<a href="mowcc-checkin.html" class="image fit"><img src="images/mowcc/dashboard.png" alt="Volunteer check-in dashboard (sample data)" /></a>
+									<p>QR-code check-in that assigns delivery routes instantly and shows loaders which lane each volunteer is
+									in. It's used on every delivery day.</p>
+									<ul class="actions special">
+										<li><a href="mowcc-checkin.html" class="button">Read Case Study</a></li>
+									</ul>
+								</article>
+							</section>
+
+						<!-- Data and Reporting -->
+							<header class="major" id="data" style="text-align:center; margin-bottom:2rem;">
+								<h2>Data and Reporting</h2>
+								<p>Reporting for Meals on Wheels Collin County. Every image uses sample data.</p>
+							</header>
+							<section class="posts">
+								<article>
+									<header>
+										<span class="date">Python &middot; pandas</span>
+										<h2><a href="https://github.com/Hassamk28/PortfolioProjects/tree/develop/data/meal-delivery-analysis">2025 Meal Delivery Analysis</a></h2>
+									</header>
+									<p>Analysis of 447,923 home-delivered meals across 28+ cities in calendar year 2025.</p>
+									<ul class="actions special">
+										<li><a href="https://github.com/Hassamk28/PortfolioProjects/tree/develop/data/meal-delivery-analysis" class="button">Read Case Study</a></li>
+									</ul>
+								</article>
+								<article>
+									<header>
+										<span class="date">Python &middot; pypdf</span>
+										<h2><a href="https://github.com/Hassamk28/PortfolioProjects/tree/develop/data/route-sheet-splitter">Route Sheet Splitter</a></h2>
+									</header>
+									<p>A script that split route sheets for 91 routes, so nobody has to do it by hand.</p>
+									<ul class="actions special">
+										<li><a href="https://github.com/Hassamk28/PortfolioProjects/tree/develop/data/route-sheet-splitter" class="button">Read Case Study</a></li>
+									</ul>
+								</article>
 								<article>
 									<header>
 										<span class="date">Python &middot; Power BI &middot; Excel</span>
@@ -108,62 +197,50 @@
 										<li><a href="mowcc-city-profiles.html" class="button">Read Case Study</a></li>
 									</ul>
 								</article>
-								<article>
-									<header>
-										<span class="date">Node.js &middot; SQLite</span>
-										<h2><a href="mowcc-checkin.html">Volunteer Check-In System</a></h2>
-									</header>
-									<a href="mowcc-checkin.html" class="image fit"><img src="images/mowcc/dashboard.png" alt="Volunteer check-in dashboard (sample data)" /></a>
-									<p>QR-code check-in that assigns delivery routes instantly and shows loaders which lane each volunteer is
-									in. It's used on every delivery day.</p>
-									<ul class="actions special">
-										<li><a href="mowcc-checkin.html" class="button">Read Case Study</a></li>
-									</ul>
-								</article>
 							</section>
 
-						<!-- Posts -->
-							<header class="major" style="text-align:center; margin-bottom:2rem;">
-								<h2>Personal Projects</h2>
-								<p>SQL, Python, Tableau, and Excel practice projects.</p>
+						<!-- Practice Projects -->
+							<header class="major" id="practice" style="text-align:center; margin-bottom:2rem;">
+								<h2>Practice Projects</h2>
+								<p>Earlier SQL, Python and Tableau work with public or sample data. There are <a href="https://github.com/Hassamk28/PortfolioProjects#practice-projects">more on GitHub</a>.</p>
 							</header>
 							<section class="posts">
 								<article>
 									<header>
 										<span class="date">Python &middot; pandas &middot; matplotlib</span>
-										<h2><a href="https://github.com/Hassamk28/PortfolioProjects/tree/develop/sales-analysis-python">Sales Data Analysis</a></h2>
+										<h2><a href="https://github.com/Hassamk28/PortfolioProjects/tree/develop/practice/sales-analysis-python">Sales Data Analysis</a></h2>
 									</header>
-									<a href="https://github.com/Hassamk28/PortfolioProjects/tree/develop/sales-analysis-python" class="image fit"><img src="images/Data analysis in python.PNG" alt="Sales analysis chart" /></a>
+									<a href="https://github.com/Hassamk28/PortfolioProjects/tree/develop/practice/sales-analysis-python" class="image fit"><img src="images/Data analysis in python.PNG" alt="Sales analysis chart" /></a>
 									<p>Merged and cleaned a year of order data, then answered five stakeholder questions. December was the top month
 									(about $4.6M), San Francisco was the top city, and iPhone + charging cable was the most common bundle. I also
 									recommended an 11 AM to 7 PM ad window based on when orders peak.</p>
 									<ul class="actions special">
-										<li><a href="https://github.com/Hassamk28/PortfolioProjects/tree/develop/sales-analysis-python" class="button">View Project</a></li>
+										<li><a href="https://github.com/Hassamk28/PortfolioProjects/tree/develop/practice/sales-analysis-python" class="button">View Project</a></li>
 									</ul>
 								</article>
 								<article>
 									<header>
 										<span class="date">SQL Server</span>
-										<h2><a href="https://github.com/Hassamk28/PortfolioProjects/tree/develop/covid-data-exploration-sql">COVID-19 Data Exploration</a></h2>
+										<h2><a href="https://github.com/Hassamk28/PortfolioProjects/tree/develop/practice/covid-data-exploration-sql">COVID-19 Data Exploration</a></h2>
 									</header>
-									<a href="https://github.com/Hassamk28/PortfolioProjects/tree/develop/covid-data-exploration-sql" class="image fit"><img src="images/COVID.jpg" alt="COVID-19 data" /></a>
+									<a href="https://github.com/Hassamk28/PortfolioProjects/tree/develop/practice/covid-data-exploration-sql" class="image fit"><img src="images/COVID.jpg" alt="COVID-19 data" /></a>
 									<p>Explored global case, death, and vaccination data. I used joins, CTEs, temp tables, and window functions to
 									calculate infection and death rates and a rolling vaccination total by country, and saved views for
 									visualization.</p>
 									<ul class="actions special">
-										<li><a href="https://github.com/Hassamk28/PortfolioProjects/tree/develop/covid-data-exploration-sql" class="button">View Project</a></li>
+										<li><a href="https://github.com/Hassamk28/PortfolioProjects/tree/develop/practice/covid-data-exploration-sql" class="button">View Project</a></li>
 									</ul>
 								</article>
 								<article>
 									<header>
 										<span class="date">SQL Server</span>
-										<h2><a href="https://github.com/Hassamk28/PortfolioProjects/tree/develop/nashville-housing-cleaning-sql">Nashville Housing Data Cleaning</a></h2>
+										<h2><a href="https://github.com/Hassamk28/PortfolioProjects/tree/develop/practice/nashville-housing-cleaning-sql">Nashville Housing Data Cleaning</a></h2>
 									</header>
-									<a href="https://github.com/Hassamk28/PortfolioProjects/tree/develop/nashville-housing-cleaning-sql" class="image fit"><img src="images/nashville houseing market.jpg" alt="Nashville housing" /></a>
+									<a href="https://github.com/Hassamk28/PortfolioProjects/tree/develop/practice/nashville-housing-cleaning-sql" class="image fit"><img src="images/nashville houseing market.jpg" alt="Nashville housing" /></a>
 									<p>Cleaned a raw real-estate dataset so it was ready for analysis. I filled missing addresses with a self-join, split
 									addresses into columns, standardized fields with CASE, and removed duplicates with ROW_NUMBER().</p>
 									<ul class="actions special">
-										<li><a href="https://github.com/Hassamk28/PortfolioProjects/tree/develop/nashville-housing-cleaning-sql" class="button">View Project</a></li>
+										<li><a href="https://github.com/Hassamk28/PortfolioProjects/tree/develop/practice/nashville-housing-cleaning-sql" class="button">View Project</a></li>
 									</ul>
 								</article>
 								<article>
@@ -178,78 +255,6 @@
 										<li><a href="https://public.tableau.com/app/profile/hassam.khan1196/viz/AirBnbFullProject_16818734127990/Dashboard1" class="button">View Dashboard</a></li>
 									</ul>
 								</article>
-								<article>
-									<header>
-										<span class="date">Tableau</span>
-										<h2><a href="https://public.tableau.com/views/NetflixMovieandTVShowsDashboard/Dashboard1?:language=en-US&amp;:display_count=n&amp;:origin=viz_share_link">Netflix Content Dashboard</a></h2>
-									</header>
-									<a href="https://public.tableau.com/views/NetflixMovieandTVShowsDashboard/Dashboard1?:language=en-US&amp;:display_count=n&amp;:origin=viz_share_link" class="image fit"><img src="images/Netflic dash.PNG" alt="Netflix dashboard" /></a>
-									<p>An interactive dashboard of Netflix movies and TV shows from 2008 through 2020, with several views of the
-									catalog on one page.</p>
-									<ul class="actions special">
-										<li><a href="https://public.tableau.com/views/NetflixMovieandTVShowsDashboard/Dashboard1?:language=en-US&amp;:display_count=n&amp;:origin=viz_share_link" class="button">View Dashboard</a></li>
-									</ul>
-								</article>
-								<article>
-									<header>
-										<span class="date">Excel</span>
-										<h2><a href="https://1drv.ms/x/s!AkhMkr6zhVUejnRiDT92O3jlS-j-?e=PXw5gT">Bike Sales Dashboard</a></h2>
-									</header>
-									<a href="https://1drv.ms/x/s!AkhMkr6zhVUejnRiDT92O3jlS-j-?e=PXw5gT" class="image fit"><img src="images/Capture.PNG" alt="Bike sales Excel dashboard" /></a>
-									<p>Took raw bike-purchase data, cleaned it in Excel, and turned it into a dashboard that shows who is buying
-									bikes.</p>
-									<ul class="actions special">
-										<li><a href="https://1drv.ms/x/s!AkhMkr6zhVUejnRiDT92O3jlS-j-?e=PXw5gT" class="button">View Dashboard</a></li>
-									</ul>
-								</article>
-								<article>
-									<header>
-										<span class="date">Python &middot; pandas</span>
-										<h2><a href="https://github.com/Hassamk28/PortfolioProjects/tree/develop/data-cleaning-pandas">Data Cleaning in pandas</a></h2>
-									</header>
-									<a href="https://github.com/Hassamk28/PortfolioProjects/tree/develop/data-cleaning-pandas" class="image fit"><img src="images/pandas-logo-776F6D45BB-seeklogo.com.png" alt="pandas" /></a>
-									<p>Turned a messy customer call list into one a call team can use. I removed duplicates, standardized phone numbers,
-									split addresses, and removed anyone marked Do Not Contact.</p>
-									<ul class="actions special">
-										<li><a href="https://github.com/Hassamk28/PortfolioProjects/tree/develop/data-cleaning-pandas" class="button">View Project</a></li>
-									</ul>
-								</article>
-								<article>
-									<header>
-										<span class="date">Python &middot; BeautifulSoup</span>
-										<h2><a href="https://github.com/Hassamk28/PortfolioProjects/tree/develop/product-web-scraper">Product Catalog Web Scraper</a></h2>
-									</header>
-									<a href="https://github.com/Hassamk28/PortfolioProjects/tree/develop/product-web-scraper" class="image fit"><img src="images/web-scraper.png" alt="Table of scraped product names, prices, and SKUs" /></a>
-									<p>Scraped product names, prices, SKUs, and images from a multi-page online catalog into a clean CSV, with error
-									handling so one bad listing doesn't stop the run.</p>
-									<ul class="actions special">
-										<li><a href="https://github.com/Hassamk28/PortfolioProjects/tree/develop/product-web-scraper" class="button">View Project</a></li>
-									</ul>
-								</article>
-								<article>
-									<header>
-										<span class="date">Python &middot; BeautifulSoup</span>
-										<h2><a href="https://github.com/Hassamk28/PortfolioProjects/tree/develop/amazon-price-tracker">Amazon Price Tracker</a></h2>
-									</header>
-									<a href="https://github.com/Hassamk28/PortfolioProjects/tree/develop/amazon-price-tracker" class="image fit"><img src="images/amazon_logo._CB635397845_.png" alt="Amazon" /></a>
-									<p>Checks a product's live price on a schedule and adds each reading, with a date stamp, to a CSV. Over time that
-									builds a price history automatically.</p>
-									<ul class="actions special">
-										<li><a href="https://github.com/Hassamk28/PortfolioProjects/tree/develop/amazon-price-tracker" class="button">View Project</a></li>
-									</ul>
-								</article>
-								<article>
-									<header>
-										<span class="date">Python &middot; Automation</span>
-										<h2><a href="https://github.com/Hassamk28/PortfolioProjects/tree/develop/automatic-file-sorter">Automatic File Sorter</a></h2>
-									</header>
-									<a href="https://github.com/Hassamk28/PortfolioProjects/tree/develop/automatic-file-sorter" class="image fit"><img src="images/9-python.jpg" alt="Python" /></a>
-									<p>A script that sorts a cluttered Downloads folder into sub-folders by file type. It's safe to run again and
-									again.</p>
-									<ul class="actions special">
-										<li><a href="https://github.com/Hassamk28/PortfolioProjects/tree/develop/automatic-file-sorter" class="button">View Project</a></li>
-									</ul>
-								</article>
 							</section>
 
 					</div>
@@ -260,10 +265,6 @@
 							<section class="alt">
 								<h3>Location</h3>
 								<p>Collin County, Texas</p>
-							</section>
-							<section>
-								<h3>Email</h3>
-								<p><a href="mailto:hassamk234@gmail.com">hassamk234@gmail.com</a></p>
 							</section>
 							<section>
 								<h3>Social</h3>
